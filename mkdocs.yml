@@ -1,4 +1,5 @@
 site_name: My Notes
+site_url: https://tsuyunoha.github.io/test/
 
 theme:
   name: material
