@@ -3,6 +3,7 @@ site_url: https://tsuyunoha.github.io/shared-notes/
 
 theme:
   name: material
+  custom_dir: overrides
   language: zh-TW
   features:
     - navigation.sections
